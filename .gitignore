@@ -1,0 +1,23 @@
+# Arquivos compilados do Java
+*.class
+bin/
+target/
+build/
+
+# Configurações do Eclipse
+.metadata/
+.settings/
+.classpath
+.project
+*.tmp
+*.bak
+
+# Logs e arquivos compactados
+*.log
+*.jar
+*.war
+*.ear
+
+# Arquivos do sistema (Linux/Windows)
+.DS_Store
+Thumbs.db
