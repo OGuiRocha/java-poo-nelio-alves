@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;util.Dollar&apos; to &apos;DollarCalculates&apos;&#x0A;- Original project: &apos;dollar&apos;&#x0A;- Original element: &apos;util.Dollar&apos;&#x0A;- Renamed element: &apos;util.DollarCalculates&apos;&#x0A;- Update references to refactored element&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Dollar&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;util{Dollar.java[Dollar" matchStrategy="1" name="DollarCalculates" qualified="false" references="true" similarDeclarations="false" stamp="1792421914353" textual="false" version="1.0"/>
+</session>
