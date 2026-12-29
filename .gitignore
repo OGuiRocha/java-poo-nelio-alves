@@ -21,3 +21,8 @@ build/
 # Arquivos do sistema (Linux/Windows)
 .DS_Store
 Thumbs.db
+
+# Outros projetos locais que não vão para este repositório
+primeiro_programa/
+teste_fixaxao/
+teste_leitura/
