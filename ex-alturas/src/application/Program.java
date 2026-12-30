@@ -37,18 +37,16 @@ public class Program {
 		System.out.printf("Altura média: %.2f%n", alturaMedia);
 		
 		double contPorcentagemMenores = 0;
-		String[] arrayNomesDeMenores = new String[n];
 		for (int i = 0; i < array.length; i++) {
 			if (array[i].getIdade() < 16) {
-				arrayNomesDeMenores[i] = array[i].getNome();
 				contPorcentagemMenores++;
 			}
 		}
 		double porcentagemMenores = contPorcentagemMenores/array.length*100;
 		System.out.printf("Pessoas com menos de 16 anos: %.1f%%%n", porcentagemMenores);
 		for (int i = 0; i < array.length; i++) {
-			if (arrayNomesDeMenores[i] != null) {
-				System.out.println(arrayNomesDeMenores[i]);
+			if (array[i].getIdade() < 16) {
+				System.out.println(array[i].getNome());
 			}
 		}
 		
