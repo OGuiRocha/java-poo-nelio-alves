@@ -6,27 +6,31 @@
 
 Repositório dedicado aos exercícios de fixação e projetos práticos desenvolvidos durante o curso **Java COMPLETO Programação Orientada a Objetos + Projetos**, ministrado pelo professor **Nélio Alves**.
 
-O objetivo é consolidar a base de Java, aplicar boas práticas de POO e manter um histórico organizado da minha evolução nos estudos.
+O objetivo é consolidar a base da linguagem Java, aplicar boas práticas de Programação Orientada a Objetos e registrar a evolução dos estudos ao longo do curso.
 
 ---
 
-## Exercícios e Projetos
+## Tópicos Praticados
 
-| Pasta | Descrição | Conceitos praticados |
-| :--- | :--- | :--- |
-| [`conta-bancaria`](./conta-bancaria/src) | Sistema simples de cadastro e movimentação de conta bancária (depósito e saque com taxa). | Construtores, sobrecarga, encapsulamento, `getters`/`setters` e `toString()`. |
-| [`dollar-converter`](./dollar-converter/src) | Conversor de dólar para real considerando o valor do dólar, quantidade comprada e IOF. | Membros estáticos (`static`), classes utilitárias e organização em pacotes. |
+Os exercícios deste repositório abrangem conceitos fundamentais e intermediários de Java, incluindo:
+
+- Lógica de programação e sintaxe Java
+- Classes, atributos, métodos e membros estáticos
+- Construtores, sobrecarga, encapsulamento e `this`
+- Estruturas de dados em memória (arrays, listas e matrizes)
+- Composição, enumerações, herança e polimorfismo
+- Tratamento de exceções e manipulação de arquivos
 
 ---
 
 ## Estrutura do Repositório
 
-Cada exercício fica em sua própria pasta, mantendo apenas o código-fonte (`src/`):
+Cada exercício ou projeto prático está organizado em sua própria pasta, contendo apenas o código-fonte (`src/`):
 
 ```text
 java-poo-nelio-alves/
 ├── .gitignore
-├── conta-bancaria/
+├── nome-do-exercicio-1/
 │   └── src/
-└── dollar-converter/
+└── nome-do-exercicio-2/
     └── src/
